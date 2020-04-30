@@ -89,8 +89,8 @@ Copy source to clipboard enter CTRL-E in terminal and right-click  mouse-button 
 Upload [w600_net2ser.py](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/w600_net2ser.py) via FTP to board.
 
 You can persist this script, starting after Reset by adding this to main.py:
-`code`import w600_net2ser
-`code`w600_net2ser.main()
+`import w600_net2ser
+w600_net2ser.main()`
 
 
 
