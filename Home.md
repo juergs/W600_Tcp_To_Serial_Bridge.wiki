@@ -8,8 +8,8 @@ https://github.com/SeeedDocument/W600_Module/tree/master/res
 Module Air602: https://www.seeedstudio.com/Air602-WiFi-Module.html
 Development-Board: https://www.seeedstudio.com/Air602-WiFi-Development-Board.html
 Specs and documents: http://www.winnermicro.com/en/html/1/156/158/536.html
-<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n.png" alt="drawing" width="800"/>
-<img src="drawing.jpg" alt="drawing" width="200"/>
+<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n.png" width="800"/>
+<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n_nah.png" width="200"/>
 
 Other Boards (to be done):
 
