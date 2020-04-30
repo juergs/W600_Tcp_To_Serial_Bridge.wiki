@@ -72,6 +72,10 @@ if you want to download and install the board definition of W600.
 Second method: make Micropython-Image with Bootloader (.fls) persistent, by switching the board, holding PA_0 low, on!
 The developers had forgotten to add an extra pad exactly for that requirement. 
 So you will have to target directly pin 13 on the cpu-chip!
+
+<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/W600_PA0_Bootmode.png" width="400"/>
+
+
 Using **download.py** instead of **w600tool.py**! 
 
     *REM python3 "D:\Work_STM32\_Hardware\Air602\_software\w600tool-0.1\w600tool.py" -p COM15 --upload-baud 115200 --upload "D:\Work_Air602\_firmware\W60x_MicroPython_1.10_B1.5_img\W60X_MicroPython_1.10_B1.5_img\1M_Flash\wm_w600.fls"*
