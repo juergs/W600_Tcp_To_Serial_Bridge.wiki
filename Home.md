@@ -108,4 +108,4 @@ Yes, resolve blocking **_socket.recv()_**-method ...
 
 [non blocking](https://medium.com/vaidikkapoor/understanding-non-blocking-i-o-with-python-part-1-ec31a2e2db9b)
 
-
+[convert-bytes-to-a-string](https://stackoverflow.com/questions/606191/convert-bytes-to-a-string)
