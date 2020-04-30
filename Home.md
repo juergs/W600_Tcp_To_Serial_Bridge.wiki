@@ -64,7 +64,7 @@ If Arduino is your preferred programming tool:</ br>
 if you want to download and install the board definition of W600.
 
     add W600 board manager URL from File -> Preference
-    copy and paste the link https://raw.githubusercontent.com/salmanfarisvp/snippet/master/package_wmcom_index.json
+    copy and paste the link `https://raw.githubusercontent.com/salmanfarisvp/snippet/master/package_wmcom_index.json`
     open Board Manager Tools -> Board -> Board Manager
     search for W600 and click install.
     
