@@ -120,20 +120,19 @@ Yes, resolve blocking **_socket.recv()_**-method ...
 
 [Socket@Micropython](http://docs.micropython.org/en/v1.9.3/pyboard/library/usocket.html)
 
-_   
-    __            __
-    \ \    /\    / /
+  
+
+_    \ \    /\    / /
      \ \  /  \  / /
       \ \/ /\ \/ /
        \  /  \  /
        / /\  / /\
       / /\ \/ /\ \
      / /  \  /  \ \
-    /_/    \/    \_\
+    / /    \/    \ \
 
     WinnerMicro W600
 
 MicroPython v1.10-284-g2eee4e2-dirty on 2019-11-08; WinnerMicro module with W600
 Type "help()" for more information.
->>>
-_
+>>>_
