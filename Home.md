@@ -139,7 +139,7 @@ or
 
     >>> help("modules")
 
-and code.completion:
+and via code.completion (!):
 
     >>> import machine
     >>> machine.
