@@ -176,3 +176,5 @@ and via code.completion (!):
     >>> socket.
 
 Specific method-implementation may vary heavily from MP-version to board-type!  ;-(
+
+![socket_module prototypes](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/Air602__firmware_W60X_MicroPython_1.10_B1.5_src_ports_w60x_modules_modus.png)
