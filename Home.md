@@ -69,9 +69,10 @@ if you want to download and install the board definition of W600.
     Open Board Manager Tools -> Board -> Board Manager
     search for W600 and click install.
     
-Second method: make Micropython with adequate Bootloader persistent, switching the board on holding PA_0 Low!
-The developer had forgotten to add an pad for that requirement. So you will have to target directly pin 13 on the cpu-chip!
-Using for this purpouse **download.py** instead of **w600tool.py**! 
+Second method: make Micropython-Image with Bootloader (.fls) persistent, by switching the board, holding PA_0 low, on!
+The developers had forgotten to add an extra pad exactly for that requirement. 
+So you will have to target directly pin 13 on the cpu-chip!
+Using **download.py** instead of **w600tool.py**! 
 
     *REM python3 "D:\Work_STM32\_Hardware\Air602\_software\w600tool-0.1\w600tool.py" -p COM15 --upload-baud 115200 --upload "D:\Work_Air602\_firmware\W60x_MicroPython_1.10_B1.5_img\W60X_MicroPython_1.10_B1.5_img\1M_Flash\wm_w600.fls"*
     REM remember to push PA0 constantly to GND during update-process
