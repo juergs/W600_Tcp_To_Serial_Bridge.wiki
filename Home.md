@@ -131,3 +131,33 @@ via RAW-REPL-MODE:
 by pressing CTRL-D in terminal and right mouse-button-click: 
   
 ![clipboard](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/MicroPython%20and%20TeraTerm%20in%20raw-repl-mode-pastnig%20code%20via%20clipboard.png)
+
+Check implemented modules by entering in terminal-console:
+
+>>> help()
+or 
+>>> help("modules")
+and code.completion:
+
+    >>> import machine
+    >>> machine.
+    __class__       __name__        ADC             DEEPSLEEP_RESET
+     GPIO_WAKUP      I2C             PSLEEP          PSWAKEUP
+     PWM             PWRON_RESET     Pin             RTC
+     SPI             Signal          TIMER_WAKUP     Timer
+     UART            WDT             deepsleep       disable_irq
+     enable_irq      freq            idle            reset
+     reset_cause     sleep           time_pulse_us   unique_id
+     wake_reason
+    >>> machine.
+
+    >>> import socket
+    >>> socket.
+    __class__       __init__        __name__        AF_INET
+    AF_INET6        IPPROTO_IP      IPPROTO_TCP     IPPROTO_UDP
+    IP_ADD_MEMBERSHIP               SOCK_DGRAM      SOCK_RAW
+    SOCK_STREAM     SOL_SOCKET      SO_REUSEADDR    getaddrinfo
+    socket
+    >>> socket.
+
+Specific method-implementation may variy from MP-version to board!  ;-(
