@@ -121,18 +121,4 @@ Yes, resolve blocking **_socket.recv()_**-method ...
 [Socket@Micropython](http://docs.micropython.org/en/v1.9.3/pyboard/library/usocket.html)
 
   
-
-_    \ \    /\    / /
-     \ \  /  \  / /
-      \ \/ /\ \/ /
-       \  /  \  /
-       / /\  / /\
-      / /\ \/ /\ \
-     / /  \  /  \ \
-    / /    \/    \ \
-
-    WinnerMicro W600
-
-MicroPython v1.10-284-g2eee4e2-dirty on 2019-11-08; WinnerMicro module with W600
-Type "help()" for more information.
->>>_
+![clipboard](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/MicroPython%20and%20TeraTerm%20in%20raw-repl-mode-pastnig%20code%20via%20clipboard.png)
