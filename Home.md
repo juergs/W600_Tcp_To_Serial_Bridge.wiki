@@ -101,3 +101,7 @@ You can persist this script, starting after Reset by adding this to **main.py**:
 <img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/MapleSDuino-Serial_Bridge_W600.png" width="800"/>
 
 
+**Room for improvements:**
+Yes, resolve blocking **_socket.recv()_**-method ...
+
+
