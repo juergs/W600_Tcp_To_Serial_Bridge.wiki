@@ -40,7 +40,8 @@ The Module Air602 will be delivered with a AT-command firmware, which in my opin
 
 
 There would be two modes on programming Micropython to the board:
-So, first action is to reprogram the board's firmware using this pyton-upload-script from [here](https://github.com/vshymanskyy/w600tool)
+
+So, first action would be to reprogram the board's firmware using this pyton-upload-script from [here](https://github.com/vshymanskyy/w600tool)
 
 Usage: 
 
