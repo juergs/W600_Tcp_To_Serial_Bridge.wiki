@@ -124,5 +124,8 @@ Yes, resolve blocking **_socket.recv()_**-method ...
 [Socket@Micropython](http://docs.micropython.org/en/v1.9.3/pyboard/library/usocket.html)
 
 ## Development 
-via REPL: pressing CTRL-D in terminal and right mousbutton-click:   
+via RAW-REPL-MODE: 
+
+by pressing CTRL-D in terminal and right mouse-button-click: 
+  
 ![clipboard](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/MicroPython%20and%20TeraTerm%20in%20raw-repl-mode-pastnig%20code%20via%20clipboard.png)
