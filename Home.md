@@ -174,4 +174,4 @@ and via code.completion (!):
     socket
     >>> socket.
 
-Specific method-implementation may vary heavyly from MP-version to board!  ;-(
+Specific method-implementation may vary heavily from MP-version to board!  ;-(
