@@ -3,20 +3,11 @@ Welcome to the W600_Tcp_To_Serial_Bridge wiki!
 # W600_Tcp_To_Serial_Bridge
 ### TCP-Server for serial bridging over WLAN for WEMOS W600
 
-Some infos to W600-Processor and AirW602-Board:
-https://github.com/SeeedDocument/W600_Module/tree/master/res
-
-Module Air602: 
-https://www.seeedstudio.com/Air602-WiFi-Module.html
-
-Development-Board: 
-https://www.seeedstudio.com/Air602-WiFi-Development-Board.html
-
-Specs and documents: 
-http://www.winnermicro.com/en/html/1/156/158/536.html
-
-Micropyhon-Ports:
-https://github.com/micropython/micropython/pull/4679
+[Some infos to W600-Processor and AirW602-Board](https://github.com/SeeedDocument/W600_Module/tree/master/res)
+[Module Air602](https://www.seeedstudio.com/Air602-WiFi-Module.html)
+[Development-Board](https://www.seeedstudio.com/Air602-WiFi-Development-Board.html)
+[Specs and documents](http://www.winnermicro.com/en/html/1/156/158/536.html)
+[Micropyhon-Ports](https://github.com/micropython/micropython/pull/4679)
 
 <img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n.png" width="800"/>
 <img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n_nah.png" width="200"/>
@@ -86,5 +77,7 @@ REM using download.py instead of w600tool.py!
 cd D:\Work_Air602_software\w600tool-0.1
 python .\download.py -p COM15 -b 115200 --upload D:\Work_Air602_firmware\W60x_MicroPython_1.10_B1.5_img\W60X_MicroPython_1.10_B1.5_img\1M_Flash\wm_w600.fls
 pause*
+
+Upload Source code: [Description] (https://www.digi.com/resources/documentation/digidocs/90002219/tasks/t_xb_socket_basic.htm)
 
 
