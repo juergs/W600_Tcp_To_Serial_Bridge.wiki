@@ -11,7 +11,7 @@ Welcome to the W600_Tcp_To_Serial_Bridge wiki!
 
 [Specs and documents](http://www.winnermicro.com/en/html/1/156/158/536.html)
 
-[Micropyhon-Ports](https://github.com/micropython/micropython/pull/4679)
+[Micropyhon-Ports](https://github.com/micropython/micropython/pull/4679) [3rd party documentation](https://www.digi.com/resources/documentation/digidocs/PDFs/90002219.pdf)
 
 [SECBOOT-Bootloader](https://docs.pycom.io/gettingstarted/programming/safeboot/)
 
