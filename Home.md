@@ -134,9 +134,9 @@ by pressing CTRL-D in terminal and right mouse-button-click:
 
 Check implemented modules by entering in terminal-console:
 
->>> help()
+    >>> help()
 or 
->>> help("modules")
+    >>> help("modules")
 and code.completion:
 
     >>> import machine
