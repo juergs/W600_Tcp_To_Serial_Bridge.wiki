@@ -111,3 +111,5 @@ Yes, resolve blocking **_socket.recv()_**-method ...
 [convert-bytes-to-a-string](https://stackoverflow.com/questions/606191/convert-bytes-to-a-string)
 
 [esp8266](https://github.com/micropython/micropython/issues/3164)
+
+[Socket@Micropython](http://docs.micropython.org/en/v1.9.3/pyboard/library/usocket.html)
