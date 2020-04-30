@@ -139,6 +139,18 @@ or
 
     >>> help("modules")
 
+    >>> help("modules")
+    __main__          machine           uctypes           uselect
+    _boot             math              uerrno            usocket
+    _onewire          micropython       uhashlib          ustruct
+    _thread           network           uheapq            utime
+    builtins          ntptime           uio               utimeq
+    cmath             sys               ujson             uwebsocket
+    easyw600          uarray            uos               uzlib
+    framebuf          ubinascii         urandom           w600
+    gc                ucollections      ure
+    Plus any modules on the filesystem
+
 and via code.completion (!):
 
     >>> import machine
