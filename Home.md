@@ -81,4 +81,16 @@ Using for this purpouse **download.py** instead of **w600tool.py**!
 
 [Upload source code](https://www.digi.com/resources/documentation/digidocs/90002219/tasks/t_xb_socket_basic.htm)
 
+This script [WLAN Connect with FTP-Server](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/connect_jsi_main.py) manages the Ethernet connection to the board. Enabling a ftp-server for code download.
+
+I prefer [Teraterm](https://ttssh2.osdn.jp/index.html.en) with serial connection enter code via copy&paste onto the board!
+Copy source to clipboard enter CTRL-E in terminal and right-click  mouse-button to upload code in raw-REPL-mode. 
+
+Upload [w600_net2ser.py](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/w600_net2ser.py) via FTP to board.
+
+You can persist this script, starting after Reset by adding this to main.py:
+`code`import w600_net2ser
+`code`w600_net2ser.main()
+
+
 
