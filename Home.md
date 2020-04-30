@@ -72,8 +72,7 @@ Second method: make Micropython with adequate Bootloader persistent, switching t
 The developer had forgotten to add an pad for that requirement. So you will have to target directly pin 13 on the cpu-chip!
 Using for this purpouse **download.py** instead of **w600tool.py**! 
 
-*REM python3 "D:\Work_STM32\_Hardware\Air602\_software\w600tool-0.1\w600tool.py" -p COM15 --upload-baud 115200 --upload "D:\Work_Air602\_firmware\W60x_MicroPython_1.10_B1.5_img\W60X_MicroPython_1.10_B1.5_img\1M_Flash\wm_w600.fls"*
-
+    *REM python3 "D:\Work_STM32\_Hardware\Air602\_software\w600tool-0.1\w600tool.py" -p COM15 --upload-baud 115200 --upload "D:\Work_Air602\_firmware\W60x_MicroPython_1.10_B1.5_img\W60X_MicroPython_1.10_B1.5_img\1M_Flash\wm_w600.fls"*
     REM remember to push PA0 constantly to GND during update-process
     REM using download.py instead of w600tool.py! 
     cd D:\Work_Air602_software\w600tool-0.1
