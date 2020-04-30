@@ -92,7 +92,7 @@ You can persist this script, starting after Reset by adding this to **main.py**:
 
     import w600_net2ser
 
-    w600_net2ser.main()`
+    w600_net2ser.main()
 
 
 
