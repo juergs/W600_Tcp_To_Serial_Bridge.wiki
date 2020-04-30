@@ -126,7 +126,7 @@ Yes, resolve blocking **_socket.recv()_**-method ...
 [Socket@Micropython](http://docs.micropython.org/en/v1.9.3/pyboard/library/usocket.html)
 
 ## Development 
-via RAW-REPL-MODE: 
+via [RAW-REPL-MODE](https://pycopy.readthedocs.io/en/latest/reference/repl.html): 
 
 by pressing CTRL-D in terminal and right mouse-button-click: 
   
