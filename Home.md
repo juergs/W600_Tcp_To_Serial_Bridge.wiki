@@ -60,12 +60,13 @@ Uploading C:\Users\js\AppData\Local\Temp\arduino_build_131628/sketch_apr16a.ino.
 Total time elapsed: 00:00:27
 Reset board to run user code…*
 
-If Arduino is your preferred programming tool:</ br>
+If Arduino is your preferred programming tool (C/C++):
+
 if you want to download and install the board definition of W600.
 
-    add W600 board manager URL from File -> Preference
-    copy and paste the link `https://raw.githubusercontent.com/salmanfarisvp/snippet/master/package_wmcom_index.json`
-    open Board Manager Tools -> Board -> Board Manager
+    Add W600 board manager URL from File -> Preference
+    Copy and paste the link https://raw.githubusercontent.com/salmanfarisvp/snippet/master/package_wmcom_index.json
+    Open Board Manager Tools -> Board -> Board Manager
     search for W600 and click install.
     
 Second method: make Micropython with adequate Bootloader persistent, switching the board on holding PA_0 Low!
