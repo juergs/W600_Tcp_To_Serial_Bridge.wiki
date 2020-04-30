@@ -80,6 +80,6 @@ cd D:\Work_Air602_software\w600tool-0.1
 python .\download.py -p COM15 -b 115200 --upload D:\Work_Air602_firmware\W60x_MicroPython_1.10_B1.5_img\W60X_MicroPython_1.10_B1.5_img\1M_Flash\wm_w600.fls
 pause*
 
-Upload Source code: [Description] (https://www.digi.com/resources/documentation/digidocs/90002219/tasks/t_xb_socket_basic.htm)
+[Upload source code](https://www.digi.com/resources/documentation/digidocs/90002219/tasks/t_xb_socket_basic.htm)
 
 
