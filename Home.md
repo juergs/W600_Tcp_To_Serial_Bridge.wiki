@@ -1,19 +1,27 @@
 Welcome to the W600_Tcp_To_Serial_Bridge wiki!
 
 # W600_Tcp_To_Serial_Bridge
-TCP-Server for serial bridging over WLAN for WEMOS W600
+### TCP-Server for serial bridging over WLAN for WEMOS W600
+
 Some infos to W600-Processor and AirW602-Board:
 https://github.com/SeeedDocument/W600_Module/tree/master/res
 
-Module Air602: https://www.seeedstudio.com/Air602-WiFi-Module.html
-Development-Board: https://www.seeedstudio.com/Air602-WiFi-Development-Board.html
-Specs and documents: http://www.winnermicro.com/en/html/1/156/158/536.html
+Module Air602: 
+https://www.seeedstudio.com/Air602-WiFi-Module.html
+
+Development-Board: 
+https://www.seeedstudio.com/Air602-WiFi-Development-Board.html
+
+Specs and documents: 
+http://www.winnermicro.com/en/html/1/156/158/536.html
+
+Micropyhon-Ports:
+https://github.com/micropython/micropython/pull/4679
+
 <img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n.png" width="800"/>
 <img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n_nah.png" width="200"/>
 
-Other Boards (to be done):
-
-How-To:
+### How-To:
 The Module Air602 will be delivered with a AT-command firmware, which in my opinion is completly waste of time using it. ;-(
 
 Micropython image from Winner:
