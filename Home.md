@@ -15,6 +15,8 @@ Welcome to the W600_Tcp_To_Serial_Bridge wiki!
 
 [SECBOOT-Bootloader](https://docs.pycom.io/gettingstarted/programming/safeboot/)
 
+[logging](https://github.com/micropython/micropython-lib/blob/master/logging/logging.py)
+
 <img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n.png" width="800"/>
 <img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n_nah.png" width="200"/>
 
