@@ -9,7 +9,7 @@ Welcome to the W600_Tcp_To_Serial_Bridge wiki!
 
 [Development-Board](https://www.seeedstudio.com/Air602-WiFi-Development-Board.html)
 
-[Specs and documents](http://www.winnermicro.com/en/html/1/156/158/536.html) and [manufacturer overview/documents](http://www.winnermicro.com/en/html/1//156/158/index.html)
+[Specs and documents](http://www.winnermicro.com/en/html/1/156/158/536.html) and [manufacturer overview/documents](http://www.winnermicro.com/en/html/1//156/158/index.html) SoC-MCUs: W600, W601, W500
 
 [Micropyhon-Ports](https://github.com/micropython/micropython/pull/4679) and very useful [3rd party introduction](https://www.digi.com/resources/documentation/digidocs/PDFs/90002219.pdf)
 
