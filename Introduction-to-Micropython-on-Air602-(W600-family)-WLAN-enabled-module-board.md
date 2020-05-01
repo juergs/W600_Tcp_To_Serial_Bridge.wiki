@@ -19,6 +19,8 @@ Welcome to the W600_Tcp_To_Serial_Bridge wiki!
 
 [usocket](https://docs.pycom.io/firmwareapi/micropython/usocket/)
 
+[Usage](https://forum.fhem.de/index.php?topic=110180.0) in Fhem-forum (german, Home-Automation)
+
 <img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n.png" width="800"/>
 <img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n_nah.png" width="200"/>
 
