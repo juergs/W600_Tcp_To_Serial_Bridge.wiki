@@ -13,7 +13,7 @@ Welcome to the W600_Tcp_To_Serial_Bridge wiki!
 
 [Micropyhon-Ports](https://github.com/micropython/micropython/pull/4679) and very useful [3rd party introduction](https://www.digi.com/resources/documentation/digidocs/PDFs/90002219.pdf)
 
-[SECBOOT-Bootloader](https://docs.pycom.io/gettingstarted/programming/safeboot/) and [persistance](https://forum.seeedstudio.com/t/changing-at-firmware-to-micopython-img-file-is-not-persistent-after-reset/251576)
+[SECBOOT-Bootloader](https://docs.pycom.io/gettingstarted/programming/safeboot/) and [persistence](https://forum.seeedstudio.com/t/changing-at-firmware-to-micopython-img-file-is-not-persistent-after-reset/251576)
 
 [logging](https://github.com/micropython/micropython-lib/blob/master/logging/logging.py)
 
