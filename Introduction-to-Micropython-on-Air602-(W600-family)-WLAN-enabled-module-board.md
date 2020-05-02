@@ -37,7 +37,7 @@ The Module Air602 will be delivered with a AT-command firmware, which in my opin
 
 [Micropython_Lib](https://github.com/micropython/micropython-lib)
 
-[Get started with Wemos W600](https://docs.wemos.cc/en/latest/tutorials/w600/get_started_with_micropython_w600.html)
+[Get started with Wemos W600](https://docs.wemos.cc/en/latest/tutorials/w600/get_started_with_micropython_w600.html) and [w600-micropython get startet](http://www.ultratechie.com/projects/w600-micropython/)
 
 [Bootloader+AT-Firmware](https://download.w600.fun/?dir=firmware)
 
