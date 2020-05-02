@@ -7,7 +7,7 @@ Welcome to the W600_Tcp_To_Serial_Bridge wiki!
 
 [Module Air602](https://www.seeedstudio.com/Air602-WiFi-Module.html)
 
-[Development-Board](https://www.seeedstudio.com/Air602-WiFi-Development-Board.html)
+[Development-Board](https://www.seeedstudio.com/Air602-WiFi-Development-Board.html) and [Pin-Reference](https://github.com/w600/sdk/blob/master/include/driver/wm_io.h)
 
 [Specs and documents](http://www.winnermicro.com/en/html/1/156/158/536.html) and [manufacturer overview/documents](http://www.winnermicro.com/en/html/1//156/158/index.html) SoC-MCUs: W600, W601, W500
 
