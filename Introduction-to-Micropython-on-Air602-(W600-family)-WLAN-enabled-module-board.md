@@ -23,8 +23,8 @@ Welcome to the W600_Tcp_To_Serial_Bridge wiki!
 
 This module uses: *W60X_MicroPython_1.10_B1.5_img\1M_Flash*
 
-<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n.png" width="800"/>
-<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n_nah.png" width="200"/>
+<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/pictures/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n.png" width="800"/>
+<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/pictures/air602%20w600%20wifi%20development%20board%20usb%20interface%20ch340n_nah.png" width="200"/>
 
 # How-To:
 The Module Air602 will be delivered with a AT-command firmware, which in my opinion is completly waste of time using it. ;-(
@@ -86,7 +86,7 @@ Second method: make Micropython-Image with Bootloader (.fls) persistent, by swit
 The developers had forgotten to add an extra pad exactly for that requirement. 
 So you will have to target directly pin 13 on the cpu-chip!
 
-<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/W600_PA0_Bootmode.png" width="400"/>
+<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/pictures/W600_PA0_Bootmode.png" width="400"/>
 
 
 Using **download.py** instead of **w600tool.py**! 
@@ -115,7 +115,7 @@ You can persist this script, starting after Reset by adding this to **main.py**:
     w600_net2ser.main()
 
 
-<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/MapleSDuino-Serial_Bridge_W600.png" width="800"/>
+<img src="https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/pictures/MapleSDuino-Serial_Bridge_W600.png" width="800"/>
 
 
 
@@ -136,7 +136,7 @@ via [RAW-REPL-MODE](https://pycopy.readthedocs.io/en/latest/reference/repl.html)
 
 by pressing CTRL-D in terminal and right mouse-button-click: 
   
-![clipboard](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/MicroPython%20and%20TeraTerm%20in%20raw-repl-mode-pastnig%20code%20via%20clipboard.png)
+![clipboard](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/pictures/MicroPython%20and%20TeraTerm%20in%20raw-repl-mode-pastnig%20code%20via%20clipboard.png)
 
 Check implemented modules by entering in terminal-console:
 
@@ -184,4 +184,4 @@ and via code.completion (!):
 Specific method-implementation may vary heavily from MP-version to board-type! 
 And even to their documentation ;-(
 
-![socket_module prototypes](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/Air602__firmware_W60X_MicroPython_1.10_B1.5_src_ports_w60x_modules_modus.png)
+![socket_module prototypes](https://github.com/juergs/W600_Tcp_To_Serial_Bridge/blob/master/pictures/Air602__firmware_W60X_MicroPython_1.10_B1.5_src_ports_w60x_modules_modus.png)
